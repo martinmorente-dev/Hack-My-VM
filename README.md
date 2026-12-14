@@ -1,7 +1,11 @@
 # Hack-My-VM
  
 🌐 [English](README.md) | [Spanish](README.es.md) | [Back](https://github.com/martinmorente-dev/Cybersecurity)
- 
+
+<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/c2247996-ddf9-488c-a547-5216fb675e7d" />
+
+
+<br><br>
 ## About
  
 This repository contains all my write-ups for machines from **Hack My VM**, a platform that hosts vulnerable virtual machines designed for practicing penetration testing and offensive security skills, in the same spirit as Hack The Box or VulnHub.
