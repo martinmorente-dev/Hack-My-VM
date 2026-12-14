@@ -2,6 +2,10 @@
 
 🌐 [Inglés](README.md) | [Español](README.es.md) | [Volver](https://github.com/martinmorente-dev/Cybersecurity)
 
+<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/b694c831-e051-459c-ad9a-63d4c153c83c" />
+
+
+<br>
 ## Sobre este repositorio
 
 Este repositorio contiene todos mis writeups de máquinas de **Hack My VM**, una plataforma que aloja máquinas virtuales vulnerables pensadas para practicar pentesting y seguridad ofensiva, en la misma línea que Hack The Box o VulnHub.
