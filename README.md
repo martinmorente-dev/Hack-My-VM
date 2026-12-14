@@ -1,6 +1,6 @@
 # Hack-My-VM
  
-🌐 [English](README.md) | [Español](README.es.md) | [Back](https://github.com/martinmorente-dev/Cybersecurity)
+🌐 [English](README.md) | [Spanish](README.es.md) | [Back](https://github.com/martinmorente-dev/Cybersecurity)
  
 ## About
  
