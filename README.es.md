@@ -12,7 +12,7 @@ Cada writeup documenta, paso a paso, todo el proceso que seguí para comprometer
 
 | Máquina | SO | Tipo | Dificultad |
 |---|---|---|---|
-| Grenade | Linux (basado en RHEL) | Web / Escalada de privilegios | Media |
+| Grenade | Linux (basado en RHEL) | Web / Escalada de privilegios | Fácil |
 
 ## 📁 Contenido
 
