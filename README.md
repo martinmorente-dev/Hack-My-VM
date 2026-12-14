@@ -12,7 +12,7 @@ Each write-up documents, step by step, the full process I followed to compromise
  
 | Machine | OS | Type | Difficulty |
 |---|---|---|---|
-| Grenade | Linux (RHEL-based) | Web / Privilege Escalation | Easy |
+| [Grenade]() | Linux (RHEL-based) | Web / Privilege Escalation | Easy |
  
 ## 📁 Contents
  
