@@ -8,13 +8,13 @@ This repository contains all my write-ups for machines from **Hack My VM**, a pl
  
 Each write-up documents, step by step, the full process I followed to compromise a machine: reconnaissance, enumeration, exploitation, and privilege escalation, up to capturing both the user and root flags.
  
-## 📝 Writeups
+## Writeups
  
 | Machine | OS | Type | Difficulty |
 |---|---|---|---|
 | [Grenade]() | Linux (RHEL-based) | Web / Privilege Escalation | Easy |
  
-## 📁 Contents
+## Contents
  
 Each machine has its own write-up covering:
  
@@ -24,7 +24,7 @@ Each machine has its own write-up covering:
 - **Privilege escalation** – elevating to root (root flag)
 - **Tools and techniques** used throughout the process
  
-## 🎯 Purpose
+## Purpose
  
 This repository serves as:
  
@@ -32,11 +32,6 @@ This repository serves as:
 - A way to practice and document methodology in penetration testing
 - A reference for other security enthusiasts learning offensive techniques
  
-## ⚠️ Disclaimer
+## Disclaimer
  
 All content here is for **educational purposes only**. The techniques, exploits, and vulnerabilities described apply exclusively to machines built for this purpose (CTF/lab environments). None of this content should be used against systems without explicit authorization.
- 
-## 👤 Author
- 
-**Martin Morente Vargas**
- 
