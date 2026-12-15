@@ -16,7 +16,7 @@ Cada writeup documenta, paso a paso, todo el proceso que seguí para comprometer
 
 | Máquina | SO | Tipo | Dificultad |
 |---|---|---|---|
-| Grenade | Linux (basado en RHEL) | Web / Escalada de privilegios | Fácil |
+| [Grenade](https://github.com/martinmorente-dev/Hack-My-VM/tree/main/Grenade) | Linux (basado en RHEL) | Web / Escalada de privilegios | Fácil |
 
 ## Contenido
 
