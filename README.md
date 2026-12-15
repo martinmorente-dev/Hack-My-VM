@@ -16,7 +16,7 @@ Each write-up documents, step by step, the full process I followed to compromise
  
 | Machine | OS | Type | Difficulty |
 |---|---|---|---|
-| [Grenade]() | Linux (RHEL-based) | Web / Privilege Escalation | Easy |
+| [Grenade](https://github.com/martinmorente-dev/Hack-My-VM/blob/main/Grenade/README.md) | Linux (RHEL-based) | Web / Privilege Escalation | Easy |
  
 ## Contents
  
