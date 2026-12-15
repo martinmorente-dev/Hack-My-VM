@@ -20,3 +20,9 @@ El acceso inicial se consigue mediante una vulnerabilidad de ejecución remota d
 - Escalada de privilegios en el kernel de Linux
 
 Para ver el proceso completo paso a paso, consulta el writeup incluido en esta carpeta.
+
+
+## 📄 Writeup
+
+- 🇬🇧 [Versión Inglés](Grenade_EN.pdf)
+- 🇪🇸 [Versión Español](Grenade.pdf)
