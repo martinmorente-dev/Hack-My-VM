@@ -1,6 +1,6 @@
 # Grenade
 
-🌐 [English](README.md) | [Español](README.es.md) | [Back](https://github.com/martinmorente-dev/Hack-My-VM/blob/main)
+🌐 [English](README.md) | [Spanish](README.es.md) | [Back](https://github.com/martinmorente-dev/Hack-My-VM/blob/main)
 
 <img width="1327" height="1185" alt="image" src="https://github.com/user-attachments/assets/4eef1966-4075-4fae-a734-9182a7bd13a4" />
 
