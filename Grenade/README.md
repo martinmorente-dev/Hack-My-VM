@@ -20,3 +20,8 @@ Initial access is gained through an unauthenticated remote code execution vulner
 - Linux kernel privilege escalation
 
 For the full step-by-step walkthrough, check out the write-up included in this folder.
+
+## 📄 Writeup
+
+- 🇬🇧 [English version](Grenade_EN.pdf)
+- 🇪🇸 [Versión en español](Grenade.pdf)
