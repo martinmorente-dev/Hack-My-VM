@@ -2,6 +2,10 @@
 
 🌐 [English](README.md) | [Español](README.es.md) | [Back](../README.md)
 
+<img width="1327" height="1185" alt="image" src="https://github.com/user-attachments/assets/4eef1966-4075-4fae-a734-9182a7bd13a4" />
+
+
+<br><br>
 ## About this machine
 
 **Grenade** is a Hack My VM machine centered around exploiting a vulnerable **WordPress** installation and then escalating privileges through a **Linux kernel vulnerability**.
